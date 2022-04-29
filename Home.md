@@ -8,7 +8,7 @@ Chic Boutique aplikacija je koja korisnicima omogućuje kupnju odjevnih artikala
 * Kristina Glavan
 * Vid Tomljenović
 
-**Mentorica tima**:
+**Mentorica tima**
 mag. inf. i asistentica Dijana Peras
 
 # Sadržaj projekta:
