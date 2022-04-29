@@ -13,3 +13,4 @@ mag. inf. i asistentica Dijana Peras
 
 # Sadržaj projekta
 [Projektna dokumentacija](https://github.com/foivz/pi22-vtomljeno-kglavan/wiki/Projektna-dokumentacija)
+[Tehnička dokumentacija](https://github.com/foivz/pi22-vtomljeno-kglavan/wiki/Tehni%C4%8Dka-dokumentacija)
