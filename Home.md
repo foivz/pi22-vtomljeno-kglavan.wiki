@@ -11,5 +11,5 @@ Chic Boutique aplikacija je koja korisnicima omogućuje kupnju odjevnih artikala
 **Mentorica tima**
 mag. inf. i asistentica Dijana Peras
 
-# Sadržaj projekta:
+# Sadržaj projekta
 [Projektna dokumentacija](https://github.com/foivz/pi22-vtomljeno-kglavan/wiki/Projektna-dokumentacija)
