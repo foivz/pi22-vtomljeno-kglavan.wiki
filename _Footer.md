@@ -1,1 +1,0 @@
-[Projektna dokumentacija](https://github.com/foivz/pi22-vtomljeno-kglavan/wiki/Projektna-dokumentacija)
