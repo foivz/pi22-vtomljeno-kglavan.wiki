@@ -1,4 +1,9 @@
-proba proba 
-proba
+# Razvojna metodika
+Smatramo kako bi nam sastanci (koje smo naveli kasnije u planu projekta) omogućili uvid u trenutno stanje proizvoda te željeno buduće. Također na kraju svake faze odvija se dodatni sastanak zajedno s revizijom onog što je učinjeno i jesu li ostvareni ciljevi dogovoreni na početnom sastanku. Upravo zbog ovoga smatramo kako bi nam odgovarao i obični vodopadni model gdje se "top-down" metodom (kao što je prikazano). No razlog iz kojeg ovo ne bi bilo u potpunosti izvedivo te preporučljivo jest taj što na ovome proizvodu radi samo dvoje ljudi. Željeli bismo se vratiti na određenu fazu u slučaju potrebe za ispravkom, primarno na fazu dizajniranja te same izrade, a to nam omogućuje tzv. pseudo-strukturna razvojna metodika.  
 
-proba
+
+# Plan projekta
+
+
+
+# Proračun troškova projekta
