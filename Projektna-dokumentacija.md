@@ -7,3 +7,4 @@ Smatramo kako bi nam sastanci (koje smo naveli kasnije u planu projekta) omoguć
 
 
 # Proračun troškova projekta
+ukupno 39 300
