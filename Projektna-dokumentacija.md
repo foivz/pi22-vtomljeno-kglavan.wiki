@@ -3,6 +3,7 @@ Smatramo kako bi nam sastanci (koje smo naveli kasnije u planu projekta) omoguć
 
 
 # Plan projekta
+Proizvod, aplikacija Chic Boutique započeta je 2.5. a planirani završetak jest 27.7. što bi značilo da proizvod razvijamo u trajanju od 63 dana. Ovo je okvirni period od dva mjeseca, što je realno izvedivo i zadovoljava zahtjeve našeg kupca, jer kako smo naveli na projektu rade dvije osobe, svaka sa svojim alatima (računalo, zapisnik) te prostor za sastanke. 
 
 ![lista final](https://user-images.githubusercontent.com/80068983/167111283-ab4be144-27a5-43ca-9139-71cc0f10b1fa.png)
 
@@ -13,6 +14,7 @@ Smatramo kako bi nam sastanci (koje smo naveli kasnije u planu projekta) omoguć
 ![oboje final2](https://user-images.githubusercontent.com/80068983/167111689-1ff27fee-3c3f-48e9-85d7-2bcd93277753.png)
 ![oboje final3](https://user-images.githubusercontent.com/80068983/167111703-92377cb9-33ed-4bab-8173-b43899bb7ae2.png)
 ![oboje final4](https://user-images.githubusercontent.com/80068983/167111710-24b04d3a-3a18-4589-a7b6-eb06acfa96bd.png)
+
 
 
 # Proračun troškova projekta
