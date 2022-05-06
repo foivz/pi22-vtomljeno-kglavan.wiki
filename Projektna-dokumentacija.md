@@ -19,7 +19,7 @@ Navedene slike preuzete su s MS Project programa u kojemu su i izrađene, a prik
 
 
 # Proračun troškova projekta
-Troškovi su određeni naravno pri izradi plana projekta, u kojemu se nalaze i aktivnosti: određivanje vremenskih i novčanih troškova (za našeg kupca). Ukupna cijena naravno ne može biti u potpunosti fiksna jer kako smo prethodno naveli, otvorena je mogućnost da se vraćamo na pojedine faze i aktivnosti u projektu, a time i provedemo više vremena na njima od trenutnog navedenog ("Effort"), a samim time cijena ide gore, iako cijena po satu jest fiksna, a nju smo pretpostavili na 110kn. Ukupni zadani "Effort" dvaju radnika jest 314,5 sati, a ukupna cijena projekta 39 300 kn. Slijedi nam razlučiti fiksne i varijabilne troškove.
-### Fiksni troškovi:
-### Varijabilni troškovi:
+Troškovi su određeni naravno pri izradi plana projekta, u kojemu se nalaze i aktivnosti: određivanje vremenskih i novčanih troškova (za našeg kupca). Ukupna cijena naravno ne može biti u potpunosti fiksna jer kako smo prethodno naveli, otvorena je mogućnost da se vraćamo na pojedine faze i aktivnosti u projektu, a time i provedemo više vremena na njima od trenutnog navedenog ("Effort"), a samim time cijena ide gore, iako cijena po satu jest fiksna, a nju smo pretpostavili na 110kn. Ukupni zadani "Effort" dvaju radnika jest 314,5 sati, a ukupna cijena projekta 39 300 kn. Slijedi nam razlučiti fiksne i * Varijabilne troškove.
+* Fiksni troškovi:
+Varijabilni troškovi:
 # Ponuda kupcu
