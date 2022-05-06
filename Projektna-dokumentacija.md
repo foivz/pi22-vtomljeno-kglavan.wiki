@@ -1,5 +1,7 @@
 # Razvojna metodika
 Smatramo kako bi nam sastanci (koje smo naveli kasnije u planu projekta) omogućili uvid u trenutno stanje proizvoda te željeno buduće. Također na kraju svake faze odvija se dodatni sastanak zajedno s revizijom onog što je učinjeno i jesu li ostvareni ciljevi dogovoreni na početnom sastanku. Upravo zbog ovoga smatramo kako bi nam odgovarao i obični vodopadni model gdje se "top-down" metodom (kao što je prikazano). No razlog iz kojeg ovo ne bi bilo u potpunosti izvedivo te preporučljivo jest taj što na ovome proizvodu radi samo dvoje ljudi. Željeli bismo se vratiti na određenu fazu u slučaju potrebe za ispravkom, primarno na fazu dizajniranja te same izrade, a to nam omogućuje tzv. pseudo-strukturna razvojna metodika.  
+![metodika razvoja](https://user-images.githubusercontent.com/80068983/167125495-8bc7b3be-6218-481e-a7d9-59caa7fc1cc9.PNG)
+
 
 
 # Plan projekta
