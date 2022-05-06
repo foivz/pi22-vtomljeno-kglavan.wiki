@@ -9,6 +9,11 @@ Smatramo kako bi nam sastanci (koje smo naveli kasnije u planu projekta) omoguć
 ![dang final](https://user-images.githubusercontent.com/80068983/167111388-844bb545-240e-458d-9e8e-9990a19e9dce.PNG)
 ![dang 2 final](https://user-images.githubusercontent.com/80068983/167111417-5bd2f139-4da6-44f1-b8cf-b4a444006799.PNG)
 
+![oboje final1](https://user-images.githubusercontent.com/80068983/167111681-227283e1-099d-41d1-91fc-d4d8f9538836.png)
+![oboje final2](https://user-images.githubusercontent.com/80068983/167111689-1ff27fee-3c3f-48e9-85d7-2bcd93277753.png)
+![oboje final3](https://user-images.githubusercontent.com/80068983/167111703-92377cb9-33ed-4bab-8173-b43899bb7ae2.png)
+![oboje final4](https://user-images.githubusercontent.com/80068983/167111710-24b04d3a-3a18-4589-a7b6-eb06acfa96bd.png)
+
 
 # Proračun troškova projekta
 ukupno 39 300
