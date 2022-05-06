@@ -26,8 +26,7 @@ Troškovi su određeni naravno pri izradi plana projekta, u kojemu se nalaze i a
 najam poslovnog prostora u iznosu od 1700 kuna, što je 3400 kuna za navedena 63 dana rada na projektu; outsorcing knjigovodstvo od 500 kuna, što je 1000 kuna za navedena 63 dana rada na projektu
 * Varijabilni troškovi: 
 električna energija 250 kuna, što je 500 kuna za navedena 63 dana rada na projektu
-* Ukupni troškovi
-
+* Ukupni troškovi:
 Cijena aplikacije je: 39 300kn, fiksni + varijabilni: 4900kn, što znači da projekt iznosi 44 200kn, s maržom 48 200kn. 
 Nadodamo li na sveukupnu cijenu projekta zahtijevani PDV u iznosu od 25% (odnosno 12 050kn) je 60 250 kn.
 # Ponuda kupcu
