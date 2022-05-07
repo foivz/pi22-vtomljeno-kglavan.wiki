@@ -30,3 +30,5 @@ električna energija 250 kuna, što je 500 kuna za navedena 63 dana rada na proj
 Cijena aplikacije je: 39 300kn, fiksni + varijabilni: 4900kn, što znači da projekt iznosi 44 200kn, s maržom 48 200kn. 
 Nadodamo li na sveukupnu cijenu projekta zahtijevani PDV u iznosu od 25% (odnosno 12 050kn) je 60 250 kn.
 # Ponuda kupcu
+
+[Ponuda](https://github.com/foivz/pi22-vtomljeno-kglavan/blob/master/Documentation/Kritiq_team_ponuda.pdf)
