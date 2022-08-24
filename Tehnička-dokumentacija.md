@@ -42,5 +42,11 @@ Artikli -
 
 ![PI era dijagram drawio](https://user-images.githubusercontent.com/80068983/186523939-953dd0f7-7519-45ae-89a0-72f8ca13f3d9.png)
 
+2.5 Korištenje aplikacije Chic Boutique 
 
+2.5.1 Korisnik (neregistrirani)
+
+2.5.2 Korisnik (registrirani kupac)
+
+2.5.3 Korisnik (administrator)
 
