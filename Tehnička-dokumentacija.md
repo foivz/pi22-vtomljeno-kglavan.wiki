@@ -21,10 +21,12 @@ Nadalje manipulacija od strane administratora sadržava sljedeće: prijavu (unos
 Dok se spomenuta baza odjevnih artikala nalazi u cloudu (phpMyAdmin), baza korisnika (kupaca i administatora) nalazi u bazi SQL Management Studia. Raspodjela kao takva bila je potrebna radi dinamičkog učitavanja fotografija artikala, no u prilog ide i činjenica kako je decentralizirana baza sigurnija od centralizirane! 
 
 ## Opis i dizajn softverskog sustava 
-Opis: 
+Opis:
+
 Korisnici (kupci i administratori) nemaju problema sa svladavanjem UI Chic Boutique aplikacijskog rješenja, također u samu aplikaciju ugrađene su informacije o trenutnoj stranici na kojoj smo pozicionirani. Riječ je o ikoni upitnika u gornjem desnom kutom čijim prelaskom miša se pokazuju navedene informacije. Administrator bi dakako trebao biti više upoznat sa samim UI te po potrebi pružati pomoć korisnicima te imati razumijevanje ove dokumentacije. 
 Sam API aplikacije je jedinstven i sva prava na isti polaže Chic Boutique, odnosno Kritiq Team, osim dijaloškog okvira kartičnog plaćanja čiji API pripada spomenutom Braintree Gatewayu. 
 Dizajn:
+
 Dizajn interakcije aktera u cjelokupnom procesu prikazana je dijagramom:
 ![entity drawio](https://user-images.githubusercontent.com/80068983/186504677-ab3244df-4843-44b9-b137-e63d72d646e6.png)
 
