@@ -40,6 +40,7 @@ Artikli -
 
 ## 2.4 ERA model
 
-![PI era dijagram drawio](https://user-images.githubusercontent.com/80068983/186523280-3f7f674b-ae4a-4b86-a950-7c066cb70178.png)
+![PI era dijagram drawio](https://user-images.githubusercontent.com/80068983/186523939-953dd0f7-7519-45ae-89a0-72f8ca13f3d9.png)
+
 
 
