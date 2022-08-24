@@ -28,5 +28,6 @@ Sam API aplikacije je jedinstven i sva prava na isti polaže Chic Boutique, odno
 Dizajn:
 
 Dizajn interakcije aktera u cjelokupnom procesu prikazana je dijagramom:
+
 ![entity drawio](https://user-images.githubusercontent.com/80068983/186504677-ab3244df-4843-44b9-b137-e63d72d646e6.png)
 
