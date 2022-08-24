@@ -25,6 +25,7 @@ Opis:
 
 Korisnici (kupci i administratori) nemaju problema sa svladavanjem UI Chic Boutique aplikacijskog rješenja, također u samu aplikaciju ugrađene su informacije o trenutnoj stranici na kojoj smo pozicionirani. Riječ je o ikoni upitnika u gornjem desnom kutom čijim prelaskom miša se pokazuju navedene informacije. Administrator bi dakako trebao biti više upoznat sa samim UI te po potrebi pružati pomoć korisnicima te imati razumijevanje ove dokumentacije. 
 Sam API aplikacije je jedinstven i sva prava na isti polaže Chic Boutique, odnosno Kritiq Team, osim dijaloškog okvira kartičnog plaćanja čiji API pripada spomenutom Braintree Gatewayu. 
+
 Dizajn:
 Dizajn interakcije aktera u cjelokupnom procesu prikazana je dijagramom:
 
