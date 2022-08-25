@@ -46,6 +46,7 @@ Baza kao što je već spomenuto decentralizirana je, a jasnije se može vidjeti 
 ## 2.5 Korištenje aplikacije Chic Boutique 
 
 ### 2.5.1 Neregistrirani korisnik
+Neregistrirani korisnik je onaj koji pri prijavi izabere opciju "Nastavi kao Gost". Ovim putem otvara mu se početni ekran dobrodošlice no njegovo ime jest "null". Omogućen mu je pregled artikala, ali ne i kupovanje istih. Slično je u internetskim aplikacijama gdje je gostu omogućen cijeli proces sve do samog plaćanja, ovime se kupca zaintrigira dovoljno da se vrati na stranice registracije gdje će se poželjeti registrirati kako bi se mogao prijaviti vlastitim računom i upotpuniti kupnju. 
 
 ### 2.5.2 Registrirani korisnik (kupac)
 
