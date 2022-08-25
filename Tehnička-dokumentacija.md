@@ -33,11 +33,11 @@ Dizajn interakcije aktera u cjelokupnom procesu prikazana je dijagramom:
 ## 2.3 Baza podataka
 Baza kao što je već spomenuto decentralizirana je, a jasnije se može vidjeti u prikazu ERA dijagrama u sljedećem poglavlju. Riječ je o lokalnoj bazi podataka s dvjema tablicama nazvanim "Registracija_korisnika" i "Administrator" ovdje nazvanim "Korisnik" i "Vrsta korisnika", više je opisano u nastavku:
 
-Korisnik - sadrži sve potrebne podatke o korisniku, koji god da on bio, kao što su e-mail, ime, lozinka (i ponovljena lozinka)
+* Korisnik - sadrži sve potrebne podatke o korisniku, koji god da on bio, kao što su e-mail, ime, lozinka (i ponovljena lozinka)
 
-Vrsta korisnika - pomoćna je tablica stvorena u ERA modelu koja direktno korelira s tablicom "Korisnik" te služi za distinkciju između tri vrste korisnika (neregistrirani, registrirani kupac te administrator)
+* Vrsta korisnika - pomoćna je tablica stvorena u ERA modelu koja direktno korelira s tablicom "Korisnik" te služi za distinkciju između tri vrste korisnika (neregistrirani, registrirani kupac te administrator)
 
-Artikli ☁️ - tablica je decentralizirana od lokalnih tablica korisnika (u MS SQL Management Studiju) te svoje mjesto nalazi na phpMyAdminu u cloudu, a sadrži sve potrebne informacije o odjevnim artiklima odnosno same artikle. Riječ je o nazivu, jediničnoj cijeni, količini posebnoj za svaku veličinu (koje su S (small), M (medium), L (large), sliku, tip artikla (kao kratki rukav, sandale, suknje itd.) te oznaku artikla (kao hlace, majice...)
+* Artikli ☁️ - tablica je decentralizirana od lokalnih tablica korisnika (u MS SQL Management Studiju) te svoje mjesto nalazi na phpMyAdminu u cloudu, a sadrži sve potrebne informacije o odjevnim artiklima odnosno same artikle. Riječ je o nazivu, jediničnoj cijeni, količini posebnoj za svaku veličinu (koje su S (small), M (medium), L (large), sliku, tip artikla (kao kratki rukav, sandale, suknje itd.) te oznaku artikla (kao hlace, majice...)
 
 ## 2.4 ERA model
 
