@@ -49,6 +49,13 @@ Baza kao što je već spomenuto decentralizirana je, a jasnije se može vidjeti 
 Neregistrirani korisnik je onaj koji pri prijavi izabere opciju "Nastavi kao Gost". Ovim putem otvara mu se početni ekran dobrodošlice no njegovo ime jest "null". Omogućen mu je pregled artikala, ali ne i kupovanje istih. Slično je u internetskim aplikacijama gdje je gostu omogućen cijeli proces sve do samog plaćanja, ovime se kupca zaintrigira dovoljno da se vrati na stranice registracije gdje će se poželjeti registrirati kako bi se mogao prijaviti vlastitim računom i upotpuniti kupnju. 
 
 ### 2.5.2 Registrirani korisnik (kupac)
+Korisniku je omogućen izbor na stranicama "Prijava_ili_registracija" gdje odlaskom na "Prijava" unosi ispravne podatke čija se valjanost i pripadnost pregledava u lokalnoj bazi podataka. Ispravne vjerodajnice dopuštaju ulazak korisniku kao kupcu u ostatak aplikacije gdje mu je omogućen pregled svih odjevnih artikala (majice, hlače, haljine, obuća), pretraga istih prema ključnim riječima, uzlazno / silazno sortiranje prema cijeni, filtriranje proizvoda prema nekim parametrima (za majice će to biti dužina rukava dok će za haljine to biti haljine ili suknje). Jednom odabran proizvod otvara se u detaljnom pogledu gdje se mogu pročitati detalji o proizvodi jednako kao i komentari korisnika. Omogućeno je dodavanje proizvoda u košaricu prije čega je potrebno odabrati željenu veličinu proizvoda (u tom trenutku pojavljuje se dostupna količina) te željenu količinu (koja mora biti unutar dopustive granice). Jednom dodan artikl nalazi se u košarici koju je moguće u potpunosti isprazniti ili izbrisati određeni artikl, za cijelo to vrijeme kupcu je omogućen prikaz ukupne cijene košarice koju plaća jednom kada odluči kliknuti na "Izbor plaćanja" gdje mu je dana opcija plaćanja karticom. Plaćanje karticom otvara Braintree Gateway API u kojemu uz unos broja kartice i datuma isteka (pod uvjetom da su ispravni) dobivamo stranicu zahvale te je kupac time direktno ažurirao zalihe količina na cloud bazi artikala. Ispisuje se .pdf datoteka računa. 
 
 ### 2.5.3 Korisnik (administrator)
+
+
+
+# 3. Produkcijska i razvojna okolina
+## 3.1 Uputa
+## 3.2 Testiranje
 
