@@ -56,6 +56,23 @@ Za razliku od kupca, administrator nema potrebe za registracijom, a razlog tomu 
 
 
 # 3. Produkcijska i razvojna okolina
-## 3.1 Uputa
+## 3.1 Upute
+
+Nakon što je korisnik preuzeo program, potrebno je preko NuGet package managera preuzeti sljedeće pakete:
+
+Braintree - [Link](https://www.nuget.org/packages/Braintree/)
+
+CefSharp - [Link](https://www.nuget.org/packages/CefSharp.WinForms/)
+
+PDFsharp - [Link](https://www.nuget.org/packages/PDFsharp/)
+
+Tada je aplikaciju moguće pokrenuti u DeBug modu, u slučaju želje za pokretanjem .exe datoteke ista se kao Release mode pokreće --> NAVESTI PUTANJU <--
 ## 3.2 Testiranje
 
+Testni podaci za prijavu različitih korisnika:
+Vrsta korisnika | Korisničko ime | Korisnička lozinka        
+------ | ----- | ------------------ 
+Administrator   | Kristina       |   KristinaCB1            
+Administrator | Vid  | VidCB2
+Kupac | probni       | probni2
+Gost | (null) | (null)
