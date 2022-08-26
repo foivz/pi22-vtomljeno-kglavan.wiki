@@ -46,7 +46,7 @@ Baza kao što je već spomenuto decentralizirana je, a jasnije se može vidjeti 
 ## 2.5 Korištenje aplikacije Chic Boutique 
 
 ### 2.5.1 Neregistrirani korisnik
-Neregistrirani korisnik je onaj koji pri prijavi izabere opciju "Nastavi kao Gost". Ovim putem otvara mu se početni ekran dobrodošlice no njegovo ime jest "null". Omogućen mu je pregled artikala, ali ne i kupovanje istih. Slično je u internetskim aplikacijama gdje je gostu omogućen cijeli proces sve do samog plaćanja, ovime se kupca zaintrigira dovoljno da se vrati na stranice registracije gdje će se poželjeti registrirati kako bi se mogao prijaviti vlastitim računom i upotpuniti kupnju. 
+Neregistrirani korisnik je onaj koji pri prijavi izabere opciju "Nastavi kao Gost". Ovim putem otvara mu se početni ekran dobrodošlice no njegovo ime jest "Guest". Omogućen mu je pregled artikala, ali ne i kupovanje istih. Slično je u internetskim aplikacijama gdje je gostu omogućen cijeli proces sve do samog plaćanja, ovime se kupca zaintrigira dovoljno da se vrati na stranice registracije gdje će se poželjeti registrirati kako bi se mogao prijaviti vlastitim računom i upotpuniti kupnju. 
 
 ### 2.5.2 Registrirani korisnik (kupac)
 Korisniku je omogućen izbor na stranicama "Prijava_ili_registracija" gdje odlaskom na "Prijava" unosi ispravne podatke čija se valjanost i pripadnost pregledava u lokalnoj bazi podataka. Ispravne vjerodajnice dopuštaju ulazak korisniku kao kupcu u ostatak aplikacije gdje mu je omogućen pregled svih odjevnih artikala (majice, hlače, haljine, obuća), pretraga istih prema ključnim riječima, uzlazno / silazno sortiranje prema cijeni, filtriranje proizvoda prema nekim parametrima (za majice će to biti dužina rukava dok će za haljine to biti haljine ili suknje). Jednom odabran proizvod otvara se u detaljnom pogledu gdje se mogu pročitati detalji o proizvodi jednako kao i komentari korisnika. Omogućeno je dodavanje proizvoda u košaricu prije čega je potrebno odabrati željenu veličinu proizvoda (u tom trenutku pojavljuje se dostupna količina) te željenu količinu (koja mora biti unutar dopustive granice). Jednom dodan artikl nalazi se u košarici koju je moguće u potpunosti isprazniti ili izbrisati određeni artikl, za cijelo to vrijeme kupcu je omogućen prikaz ukupne cijene košarice koju plaća jednom kada odluči kliknuti na "Izbor plaćanja" gdje mu je dana opcija plaćanja karticom. Plaćanje karticom otvara Braintree Gateway API u kojemu uz unos broja kartice i datuma isteka (pod uvjetom da su ispravni) dobivamo stranicu zahvale te je kupac time direktno ažurirao zalihe količina na cloud bazi artikala. Ispisuje se .pdf datoteka računa. 
@@ -57,6 +57,84 @@ Korisniku je omogućen izbor na stranicama "Prijava_ili_registracija" gdje odlas
 Za razliku od kupca, administrator nema potrebe za registracijom, a razlog tomu je se na njega gleda kao da zna svoje vjerodajnice koje su predefinirane u lokalnoj bazi, tablici administratora. Pokušavajući se prijaviti administrator unosi posebne vjerodajnice koje se provjeravaju u posebnom dijelu baze, nakon toga dobiva sličan prikaz aplikacije. Za razliku od kupca on nema mogućnosti ni potrebe ostavljati komentare na proizvode već u svakom trenutku vidi sve dostupne količine za sve aktivne proizvode te ima mogućnost kompletne manipulacije nad njima. Za razliku od kupca koji može samo umanjiti količine proizvoda svojom kupnjom, administrator kroz UI ove aplikacije može povećati količine, smanjiti, obrisati kompletno neki od artikala, stvoriti novi i naravno mijenjati jediničnu cijenu i ostale atribute baš kao i same količine. 
 
 ![PI administrator Use Case Diagram](https://user-images.githubusercontent.com/80068983/186705629-d2b0bf84-602d-4b6e-af1d-b02b7feb68a7.PNG)
+
+# 2.6 Detaljna specifikacija: Pregled odjevnih artikala
+Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i korisnici registrirani u bazi te prijavljeni. Pregled artikala sastoji se od dinamičnog čitanja baze podataka sa svim odjevnim artiklima u jednoj tablici "Artikli" sa svim njihovim informacijama! Baza se kao što je i navedeno nalazi na phpMyAdminu odnosno u "cloudu" za razliku od baze svih korisnika koji su stacionirani na lokalnoj bazi podataka u MS SQL Management Studiju. Za razliku od pregleda od strane kupaca, administratori imaju nešto drugačiji pregled!
+
+## Model aktivnosti: Pregled odjevnih artikala
+
+## Model podataka: Pregled odjevnih artikala
+
+## Dijagram klasa: Pregled odjevnih artikala
+
+## Podatkovni skup: Pregled odjevnih artikala
+
+## Pravila: Pregled odjevnih artikala
+
+## Preduvjeti: Pregled odjevnih artikala
+
+## Finalna stanja: Pregled odjevnih artikala
+
+## Prozori: Pregled odjevnih artikala
+
+
+# 2.7 Detaljna specifikacija: Detaljni pregled odjevnog artikla
+
+## Model aktivnosti: Detaljni pregled odjevnog artikla
+
+## Model podataka: Detaljni pregled odjevnog artikla
+
+## Dijagram klasa: Detaljni pregled odjevnog artikla
+
+## Podatkovni skup: Detaljni pregled odjevnog artikla
+
+## Pravila: Detaljni pregled odjevnog artikla
+
+## Preduvjeti: Detaljni pregled odjevnog artikla
+
+## Finalna stanja: Detaljni pregled odjevnog artikla
+
+## Prozori: Detaljni pregled odjevnog artikla
+
+
+# 2.8 Detaljna specifikacija: Pregled košarice
+## Model aktivnosti: Pregled košarice
+
+## Model podataka: Pregled košarice
+
+## Dijagram klasa: Pregled košarice
+
+## Podatkovni skup: Pregled košarice
+
+## Pravila: Pregled košarice
+
+## Preduvjeti: Pregled košarice
+
+## Finalna stanja: Pregled košarice
+
+## Prozori: Pregled košarice
+
+
+# 2.9 Detaljna specifikacija: Kupnja odjevnih artikala
+
+## Model aktivnosti: Kupnja odjevnih artikala
+
+## Model podataka: Kupnja odjevnih artikala
+
+## Dijagram klasa: Kupnja odjevnih artikala
+
+## Podatkovni skup: Kupnja odjevnih artikala
+
+## Pravila: Kupnja odjevnih artikala
+
+## Preduvjeti: Kupnja odjevnih artikala
+
+## Finalna stanja: Kupnja odjevnih artikala
+
+## Prozori: Kupnja odjevnih artikala
+
+## 2.9.1 BrainTree Gateway API - plaćanje kreditnom karticom
+
 
 # 3. Produkcijska i razvojna okolina
 ## 3.1 Upute
