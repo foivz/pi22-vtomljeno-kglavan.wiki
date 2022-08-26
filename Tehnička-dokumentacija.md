@@ -139,6 +139,15 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 ## Prozori: Kupnja odjevnih artikala
 
 ## 2.9.1 BrainTree Gateway API - plaćanje kreditnom karticom
+[BrainTree Gateway](https://www.braintreepayments.com/hr)
+
+[.NET SDK](https://github.com/braintree/braintree_dotnet) korišten za izradu servera koji služi plaćanju karticom
+
+[Apache Netbeans](https://netbeans.apache.org/) služio je za stvaranje stranice Braintree na koji se način onda izradio DropDown UI, a stranica poslužila za simuliranje stvarne stranice. 
+
+[Xampp](https://www.apachefriends.org/) služio je za simulaciju (Xamp Control Panel). Isti softver korišten za localhost phpMyAdmina (bazu artikala).
+
+Programski kod kopiran:
 
 
 # 3. Produkcijska i razvojna okolina
