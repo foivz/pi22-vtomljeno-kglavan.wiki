@@ -62,7 +62,7 @@ Za razliku od kupca, administrator nema potrebe za registracijom, a razlog tomu 
 Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i korisnici registrirani u bazi te prijavljeni. Pregled artikala sastoji se od dinamičnog čitanja baze podataka sa svim odjevnim artiklima u jednoj tablici "Artikli" sa svim njihovim informacijama! Baza se kao što je i navedeno nalazi na phpMyAdminu odnosno u "cloudu" za razliku od baze svih korisnika koji su stacionirani na lokalnoj bazi podataka u MS SQL Management Studiju. Za razliku od pregleda od strane kupaca, administratori imaju nešto drugačiji pregled!
 
 ## Model aktivnosti: Pregled odjevnih artikala
-![PI pregled artikala activity diagram](https://user-images.githubusercontent.com/80068983/186902462-f6323609-676a-4c36-ad22-33b241523645.png)
+![PI pregled artikala activity diagram](https://user-images.githubusercontent.com/80068983/186909697-05e3cd87-af65-441d-b8b4-395c2f11c676.png)
 
 ## Model podataka: Pregled odjevnih artikala
 
@@ -82,7 +82,7 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 # 2.7 Detaljna specifikacija: Detaljni pregled odjevnog artikla
 
 ## Model aktivnosti: Detaljni pregled odjevnog artikla
-![PI detaljni pregled artikla activity diagram](https://user-images.githubusercontent.com/80068983/186902655-4354464e-7630-46d2-9a34-1927042e43ea.png)
+![PI detaljni pregled artikla activity diagram](https://user-images.githubusercontent.com/80068983/186909722-bd094d99-8692-4145-bb7b-d20a820c50a8.png)
 
 ## Model podataka: Detaljni pregled odjevnog artikla
 
@@ -102,7 +102,7 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 # 2.8 Detaljna specifikacija: Pregled košarice
 
 ## Model aktivnosti: Pregled košarice
-![PI pregled košarice activity diagram](https://user-images.githubusercontent.com/80068983/186902548-a8dbc3ff-d1e9-46e6-9bf2-e2340b47734c.png)
+![PI pregled košarice activity diagram](https://user-images.githubusercontent.com/80068983/186909760-03b1c6d6-1532-44a4-8dd1-ba4b725e5125.png)
 
 ## Model podataka: Pregled košarice
 
@@ -120,6 +120,7 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 
 
 # 2.9 Detaljna specifikacija: Kupnja odjevnih artikala
+![PI kupnja odjevnih artikala activity diagram](https://user-images.githubusercontent.com/80068983/186909828-28e6fd95-79fc-4e81-9c24-ec0e05d41a0c.png)
 
 ## Model aktivnosti: Kupnja odjevnih artikala
 
