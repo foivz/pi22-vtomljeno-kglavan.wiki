@@ -80,6 +80,8 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 
 
 # 2.7 Detaljna specifikacija: Detaljni pregled odjevnog artikla
+Detaljnom pregledu odjevnog artikla mogu pristupiti i neregistrirani korisnici (Guest) i korisnici registrirani u bazi te prijavljeni. Pregledu pojedinog artikla pristupa se s pregleda svih artikala (određene vrste (primjer Majice)), klikom na željeni artikl. Otvara se nova forma koja nudi pregled samo odabranog artikla te sadrži sve informacije: ID artikla, naziv, cijenu, sliku te sada i veličine (S, M, L) koje nisu bile prezentirane na prethodnoj formi. Kupcima je omogućeno dodavanje artikla u košaricu, ali ne prije no što su odabrali željenu veličinu i dopuštenu količinu (ona koja se nalazi na skladištu) za isti proizvod. Odabirom željen veličine, pojavljuje se količina trenutno dostupna (čitana sa skladišta) te je kupac u mogućnosti za 30kom majice 6 veličine M izabrati upravo to, maksimalno 30kom. 
+Na istome prozoru omogućeno mu je čitati i ostavljati komentare za odabrani artikl.
 
 ## Model aktivnosti: Detaljni pregled odjevnog artikla
 ![PI detaljni pregled artikla activity diagram](https://user-images.githubusercontent.com/80068983/186909722-bd094d99-8692-4145-bb7b-d20a820c50a8.png)
@@ -100,6 +102,7 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 
 
 # 2.8 Detaljna specifikacija: Pregled košarice
+Jednom uspješno dodani artikli nalaze se u aktivnoj košarici. Košaricu je moguće pregledati klikom na akcijskim gumbić košarice, a ona otvara tablični prikaz svih artikala sa svojim detaljima (id, naziv, odabrana veličina, jedinična cijena, odabrana količina, ukupna cijena (jedinična cijena * količina)), a van tablice se prikazuje ukupni trošak svih artikala (suma stupca ukupne cijene). Nastaviti dalje, odnosno kliknuti na "Izbor plaćanja" jedino je moguće kao prijavljeni korisnik te naravno ako se nešto nalazi u košarici. Isto tako moguće je obrisati željeni artikl ili isprazniti cijelu košaricu, preduvjet je naravno da se u košarici nalazi bar jedan artikl (odnosno u tablici bar jedan red). 
 
 ## Model aktivnosti: Pregled košarice
 ![PI pregled košarice activity diagram](https://user-images.githubusercontent.com/80068983/186909760-03b1c6d6-1532-44a4-8dd1-ba4b725e5125.png)
@@ -120,9 +123,10 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 
 
 # 2.9 Detaljna specifikacija: Kupnja odjevnih artikala
-![PI kupnja odjevnih artikala activity diagram](https://user-images.githubusercontent.com/80068983/186909828-28e6fd95-79fc-4e81-9c24-ec0e05d41a0c.png)
+Jedini dijaloški okvir u cijeloj aplikaciji. Moguće mu je pristupiti samo kao prijavljeni korisnik (Kupac) te s artiklima u košarici. Jednom kada korisnik klikne "Izbor plaćanja" na pregledu košarice dobiva se forma izbora načina plaćanja gdje se bira kartično plaćanje ("Plaćanje karticom"). Dijaloški okvir tada učitava Dropdown UI, odnosno kod koji se pokreće simulira web stranicu (proces plaćanja karticom na webu) kroz BrainTree Gateway API. Ovdje su nam prikazane dostupne prepoznatljive kartice te dva mjesta unosa podataka, jedan od njih je naravno za broj kartice, dok je drugi za datum isteka kartice. Upisom broja (jednog od ponuđenih na stranicama BrainTreea) server prepoznaje o kojem tipu kartice jest riječ te mijenja ikonu prema potrebi. Upisani podaci se provjeravaju te po uspješnom završetku dijaloški okvir se zatvara te se otvara onaj WinFormsa (mali okvir sa zahvalom na kupnji). U istome trenutku SQL Querry je procesiran na strani clouda (tablica s artiklima) te su umanjene količine za odabrane veličine i njihove proizvode. Također, dobivamo .pdf datoteku u kojoj je zapisana transakcija odnosno ovo je svojevrsni račun.
 
 ## Model aktivnosti: Kupnja odjevnih artikala
+![PI kupnja odjevnih artikala activity diagram](https://user-images.githubusercontent.com/80068983/186909828-28e6fd95-79fc-4e81-9c24-ec0e05d41a0c.png)
 
 ## Model podataka: Kupnja odjevnih artikala
 
@@ -147,19 +151,71 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 
 [Xampp](https://www.apachefriends.org/) služio je za simulaciju (Xamp Control Panel). Isti softver korišten za localhost phpMyAdmina (bazu artikala).
 
-Programski kod kopiran:
+Programski [kod](https://developer.paypal.com/braintree/docs/start/drop-in) kopiran:
 
+```
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<?php
+if (isset($_GET['token'])) {
+   $token = $_GET['token'];
+}
+?>
+<html>
+    <head>
+  <meta charset="utf-8">
+        <script src="https://js.braintreegateway.com/web/dropin/1.31.2/js/dropin.min.js"></script>
+    </head>
+<body>
+<form id="payment-form" action="http://localhost:8000/" method="post">
+  <div id="dropin-container"></div>
+      <input type="submit" />
+    <input type="hidden" id="nonce" name="payment_method_nonce"/>
+  </form>
+  <script type="text/javascript">
+        const form = document.getElementById('payment-form');
+braintree.dropin.create({
+  authorization: <?php echo"'".$token."'";?>,
+  container: '#dropin-container'
+}, (error, dropinInstance) => {
+  if (error) console.error(error);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    dropinInstance.requestPaymentMethod((error, payload) => {
+      if (error) console.error(error);
+      // Step four: when the user is ready to complete their
+      //   transaction, use the dropinInstance to get a payment
+      //   method nonce for the user's selected payment method, then add
+      //   it a the hidden field before submitting the complete form to
+      //   a server-side integration
+      document.getElementById('nonce').value = payload.nonce;
+      var nonce = document.getElementById('nonce').value;
+      form.submit();
+    });
+  });
+});
+ </script>
+<body>
+</html>
+```
+Sekvencijalni dijagram radnji pri interakciji sa serverom:
+
+![PI karticno placanje Sequence Diagram](https://user-images.githubusercontent.com/80068983/186919416-a6e37f76-0f31-48de-9734-d8b98cf8b768.png)
 
 # 3. Produkcijska i razvojna okolina
 ## 3.1 Upute
 
 Nakon što je korisnik preuzeo program, potrebno je preko NuGet package managera preuzeti sljedeće pakete:
 
-Braintree - [Link](https://www.nuget.org/packages/Braintree/)
+[Braintree](https://www.nuget.org/packages/Braintree/)
 
-CefSharp - [Link](https://www.nuget.org/packages/CefSharp.WinForms/)
+[CefSharp](https://www.nuget.org/packages/CefSharp.WinForms/)
 
-PDFsharp - [Link](https://www.nuget.org/packages/PDFsharp/)
+[PDFsharp](https://www.nuget.org/packages/PDFsharp/)
 
 Tada je aplikaciju moguće pokrenuti u DeBug modu, u slučaju želje za pokretanjem .exe datoteke ista se kao Release mode pokreće --> NAVESTI PUTANJU <--
 ## 3.2 Testiranje
