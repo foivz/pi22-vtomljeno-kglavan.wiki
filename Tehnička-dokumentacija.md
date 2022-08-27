@@ -68,6 +68,7 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 ![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030118-70334ba9-874b-481c-abfb-a1c0e7b8abeb.png)
 
 ## Dijagram klasa: Pregled odjevnih artikala
+![PI pregled artikala Class Diagram Example](https://user-images.githubusercontent.com/80068983/187037256-4bdb7844-40a9-40bf-afbf-010192483b42.png)
 
 ## Podatkovni skup: Pregled odjevnih artikala
 
@@ -110,6 +111,7 @@ Jednom uspješno dodani artikli nalaze se u aktivnoj košarici. Košaricu je mog
 ![PI pregled košarice activity diagram](https://user-images.githubusercontent.com/80068983/186909760-03b1c6d6-1532-44a4-8dd1-ba4b725e5125.png)
 
 ## Model podataka: Pregled košarice
+![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030382-ffdde64a-0c6e-4f01-bc8f-d918d1f3722b.png)
 
 ## Dijagram klasa: Pregled košarice
 
