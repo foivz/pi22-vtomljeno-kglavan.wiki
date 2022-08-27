@@ -65,6 +65,7 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 ![PI pregled artikala activity diagram](https://user-images.githubusercontent.com/80068983/186909697-05e3cd87-af65-441d-b8b4-395c2f11c676.png)
 
 ## Model podataka: Pregled odjevnih artikala
+![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030118-70334ba9-874b-481c-abfb-a1c0e7b8abeb.png)
 
 ## Dijagram klasa: Pregled odjevnih artikala
 
@@ -87,6 +88,7 @@ Na istome prozoru omogućeno mu je čitati i ostavljati komentare za odabrani ar
 ![PI detaljni pregled artikla activity diagram](https://user-images.githubusercontent.com/80068983/186909722-bd094d99-8692-4145-bb7b-d20a820c50a8.png)
 
 ## Model podataka: Detaljni pregled odjevnog artikla
+![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030124-7fbf414e-9cce-4611-a207-33993dcea13e.png)
 
 ## Dijagram klasa: Detaljni pregled odjevnog artikla
 
@@ -129,6 +131,7 @@ Jedini dijaloški okvir u cijeloj aplikaciji. Moguće mu je pristupiti samo kao 
 ![PI kupnja odjevnih artikala activity diagram](https://user-images.githubusercontent.com/80068983/186909828-28e6fd95-79fc-4e81-9c24-ec0e05d41a0c.png)
 
 ## Model podataka: Kupnja odjevnih artikala
+![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030150-fb36980a-cf2b-4295-a663-24374a7e4fd7.png)
 
 ## Dijagram klasa: Kupnja odjevnih artikala
 
