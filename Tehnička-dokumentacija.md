@@ -114,6 +114,7 @@ Jednom uspješno dodani artikli nalaze se u aktivnoj košarici. Košaricu je mog
 ![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030382-ffdde64a-0c6e-4f01-bc8f-d918d1f3722b.png)
 
 ## Dijagram klasa: Pregled košarice
+![PI detaljni pregled artikla Class Diagram](https://user-images.githubusercontent.com/80068983/187076146-051099d2-e198-4a4f-95c7-8276d95d5a3e.png)
 
 ## Podatkovni skup: Pregled košarice
 
