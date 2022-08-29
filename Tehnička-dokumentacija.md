@@ -82,6 +82,9 @@ Korisnik mora biti prijavljen (što znači da prethodno mora biti registriran) i
 Klikom na ikonu odjeće (sličica haljine) u banneru, klikom na određeni tip artikla (Majice, Hlače, Haljine, Obuća) prikazuju se svi dostupni artikli u dinamičkom prikazu u stilu slika + naziv + cijena proizvoda.
 
 ## Prozori: Pregled odjevnih artikala
+![Izrezak2](https://user-images.githubusercontent.com/80068983/187255717-e8ba9b79-e32c-475b-96e5-7fb06b700a2d.PNG)
+![Izrezak3](https://user-images.githubusercontent.com/80068983/187255742-03805511-2bb2-4346-9883-1830d46fb6d6.PNG)
+![Izrezak4](https://user-images.githubusercontent.com/80068983/187255771-74354798-d642-4335-9ef5-f3375420860e.PNG)
 
 
 # 2.7 Detaljna specifikacija: Detaljni pregled odjevnog artikla
@@ -109,6 +112,8 @@ Korisnik mora biti prijavljen (što znači da prethodno mora biti registriran) i
 Klikom na jedan željeni odjevni artikl u prikazu svih artikala, prikazuju se sve detaljne informacije o artiklu. Dostavljanje u košaricu moguće dopustivo je ukoliko korisnik odabere veličinu i (dopustivu) količinu za željeni artikl.
 
 ## Prozori: Detaljni pregled odjevnog artikla
+![Izrezak5](https://user-images.githubusercontent.com/80068983/187255829-b07c9be7-ec6a-4a0b-86b7-d93f50cbed21.PNG)
+![Izrezak6](https://user-images.githubusercontent.com/80068983/187255850-f014b26d-2132-4db2-98b8-de2450c6bead.PNG)
 
 
 # 2.8 Detaljna specifikacija: Pregled košarice
@@ -132,6 +137,7 @@ Jednom uspješno dodani artikli nalaze se u aktivnoj košarici. Košaricu je mog
 ## Finalna stanja: Pregled košarice
 
 ## Prozori: Pregled košarice
+![Izrezak7](https://user-images.githubusercontent.com/80068983/187255902-554b6809-521f-4a52-b001-0f9f76f397b6.PNG)
 
 
 # 2.9 Detaljna specifikacija: Kupnja odjevnih artikala
@@ -155,6 +161,11 @@ Jedini dijaloški okvir u cijeloj aplikaciji. Moguće mu je pristupiti samo kao 
 ## Finalna stanja: Kupnja odjevnih artikala
 
 ## Prozori: Kupnja odjevnih artikala
+![Izrezak13](https://user-images.githubusercontent.com/80068983/187256025-eb86438e-707b-4343-8844-ca75732bf71a.PNG)
+![Izrezak9](https://user-images.githubusercontent.com/80068983/187256045-0e37132b-46be-4fca-9035-ef05270769a9.PNG)
+![Izrezak10](https://user-images.githubusercontent.com/80068983/187256074-d59d8086-1c3b-44df-9031-97c5f900a181.PNG)
+![Izrezak11](https://user-images.githubusercontent.com/80068983/187256112-1f09fcca-88bb-44f3-b8f3-d20ee38fb618.PNG)
+
 
 ## 2.9.1 BrainTree Gateway API - plaćanje kreditnom karticom
 [BrainTree Gateway](https://www.braintreepayments.com/hr)
