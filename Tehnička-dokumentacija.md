@@ -165,7 +165,8 @@ Jedini dijaloški okvir u cijeloj aplikaciji. Moguće mu je pristupiti samo kao 
 ![Izrezak9](https://user-images.githubusercontent.com/80068983/187256045-0e37132b-46be-4fca-9035-ef05270769a9.PNG)
 ![Izrezak10](https://user-images.githubusercontent.com/80068983/187256074-d59d8086-1c3b-44df-9031-97c5f900a181.PNG)
 ![Izrezak11](https://user-images.githubusercontent.com/80068983/187256112-1f09fcca-88bb-44f3-b8f3-d20ee38fb618.PNG)
-
+![Izrezak8](https://user-images.githubusercontent.com/80068983/187259829-332084fa-87c6-4515-b0a9-16a000943644.PNG)
+![Izrezak12](https://user-images.githubusercontent.com/80068983/187258719-44ac2954-2930-44b7-8d6e-95e5411192c2.PNG)
 
 ## 2.9.1 BrainTree Gateway API - plaćanje kreditnom karticom
 [BrainTree Gateway](https://www.braintreepayments.com/hr)
