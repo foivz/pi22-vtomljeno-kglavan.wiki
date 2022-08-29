@@ -131,10 +131,13 @@ Jednom uspješno dodani artikli nalaze se u aktivnoj košarici. Košaricu je mog
 ## Podatkovni skup: Pregled košarice
 
 ## Pravila: Pregled košarice
+Korisniku se moraju prikazati svi artikli u formi košarice (sličica košarice za kupnju) u obliku tablice (dataGridView) koje je prethodno uspješno dodao u istu. Nastavak na kupnju moguć je ukoliko košarica nije prazna i ukoliko je korisnik prijavljen, tj. ne pristupa trgovini kao gost.
 
 ## Preduvjeti: Pregled košarice
+Korisnik mora pristupiti pregledu svih artikala preko padajućeg izbornika te klikom na željeni na formi detaljnog pregleda izabrati veličinu te dopustivu količinu za istu. 
 
 ## Finalna stanja: Pregled košarice
+Klikom na košaricu (sličicu košarice za kupnju) otvara se forma s tablicom svih prethodno dodanih odjevnih artikala. Klikom na "obriši stavku" odabrani artikl se miče iz košarice te klikom na "isprazni košaricu" svi artikli trenutno prisutni se miču iz nje. Prisustvo barem jednog artikla uvjet je za nastavak na plaćanje. 
 
 ## Prozori: Pregled košarice
 ![Izrezak7](https://user-images.githubusercontent.com/80068983/187255902-554b6809-521f-4a52-b001-0f9f76f397b6.PNG)
@@ -155,10 +158,13 @@ Jedini dijaloški okvir u cijeloj aplikaciji. Moguće mu je pristupiti samo kao 
 ## Podatkovni skup: Kupnja odjevnih artikala
 
 ## Pravila: Kupnja odjevnih artikala
+Korisniku se mora prikazati dijaloški okvir za unos kartičnih podataka koji onemogućuje klik na vanjske okvire sve dok njegovi uvjeti nisu ispunjeni ili se ne odabere u potpunosti zatvoriti. 
 
 ## Preduvjeti: Kupnja odjevnih artikala
+Dijaloški okvir za kartično plaćanje pojavljuje se samo u jednom jedinom slučaju, a to je kada je registrirani i trenutno prijavljeni korisnik napunio svoju košaricu željenim artiklima te na izboru plaćanja izabrao upravo ovaj način.
 
 ## Finalna stanja: Kupnja odjevnih artikala
+Klikom na "Placanje karticom" dijaloški okvir Dropdown UI sa stranica BrainTree Gatewaya se otvara te emulira internetski prikaz za kartično plaćanje narudžbi. Otvara se UI s dva tekstualna polja za unos podataka: broj kartice i datum isteka. Unosom valjanih vjerodajnica zahtjev za narudžbom je procesiran u obliku ažuriranja baze podataka (skladišta) na način smanjenja zaliha kupljenih artikala te se ujedno i formira .pdf račun.
 
 ## Prozori: Kupnja odjevnih artikala
 ![Izrezak13](https://user-images.githubusercontent.com/80068983/187256025-eb86438e-707b-4343-8844-ca75732bf71a.PNG)
