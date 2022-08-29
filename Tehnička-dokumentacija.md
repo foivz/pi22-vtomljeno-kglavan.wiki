@@ -92,6 +92,7 @@ Na istome prozoru omogućeno mu je čitati i ostavljati komentare za odabrani ar
 ![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030124-7fbf414e-9cce-4611-a207-33993dcea13e.png)
 
 ## Dijagram klasa: Detaljni pregled odjevnog artikla
+![PI detaljni pregled artikla Class Diagram](https://user-images.githubusercontent.com/80068983/187228432-5b4038b3-ad98-4f89-bc7b-c54b2bd1d7ba.png)
 
 ## Podatkovni skup: Detaljni pregled odjevnog artikla
 
@@ -114,7 +115,7 @@ Jednom uspješno dodani artikli nalaze se u aktivnoj košarici. Košaricu je mog
 ![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030382-ffdde64a-0c6e-4f01-bc8f-d918d1f3722b.png)
 
 ## Dijagram klasa: Pregled košarice
-![PI detaljni pregled artikla Class Diagram](https://user-images.githubusercontent.com/80068983/187076146-051099d2-e198-4a4f-95c7-8276d95d5a3e.png)
+![PI kosarica Class Diagram](https://user-images.githubusercontent.com/80068983/187231432-94e26cc9-5cfb-4aa2-ab51-59964fa76d12.png)
 
 ## Podatkovni skup: Pregled košarice
 
@@ -137,6 +138,7 @@ Jedini dijaloški okvir u cijeloj aplikaciji. Moguće mu je pristupiti samo kao 
 ![PI era pregled artikala Entity Relationship Diagram](https://user-images.githubusercontent.com/80068983/187030150-fb36980a-cf2b-4295-a663-24374a7e4fd7.png)
 
 ## Dijagram klasa: Kupnja odjevnih artikala
+![PI kupnja Class Diagram](https://user-images.githubusercontent.com/80068983/187250583-68fefed8-2ad8-4b61-86e3-5e4e7cbf2f99.png)
 
 ## Podatkovni skup: Kupnja odjevnih artikala
 
