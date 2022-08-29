@@ -71,6 +71,19 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 ![PI pregled artikala Class Diagram Example](https://user-images.githubusercontent.com/80068983/187037256-4bdb7844-40a9-40bf-afbf-010192483b42.png)
 
 ## Podatkovni skup: Pregled odjevnih artikala
+Tablica: Artikli
+Atribut | Tip | Obavezni podatak
+------ | ----- | ------------------ 
+Artikli ID | INT | Da
+Korisnik ID | INT | Da
+Naziv artikla | TEXT | Da
+Cijena artikla | FLOAT | Da
+Veličina S | INT | Da
+Veličina M | INT | Da
+Veličina L | INT | Da
+Slika artikla | LONGBLOB | Da
+Tip artikla | TEXT | Da
+Oznaka artikla | TEXT | Da
 
 ## Pravila: Pregled odjevnih artikala
 Kupcu se moraju prikazati svi odjevni artikli koji se trenutno nalaze u bazi obzirom na njegov odabir iz padajućeg izbornika (Majice, Hlače, Haljine, Obuća) te po potrebi filtrirani, sortirani, pretraženi samo određeni artikli.
@@ -101,6 +114,19 @@ Na istome prozoru omogućeno mu je čitati i ostavljati komentare za odabrani ar
 ![PI detaljni pregled artikla Class Diagram](https://user-images.githubusercontent.com/80068983/187228432-5b4038b3-ad98-4f89-bc7b-c54b2bd1d7ba.png)
 
 ## Podatkovni skup: Detaljni pregled odjevnog artikla
+Tablica: Artikli
+Atribut | Tip | Obavezni podatak
+------ | ----- | ------------------ 
+Artikli ID | INT | Da
+Korisnik ID | INT | Da
+Naziv artikla | TEXT | Da
+Cijena artikla | FLOAT | Da
+Veličina S | INT | Da
+Veličina M | INT | Da
+Veličina L | INT | Da
+Slika artikla | LONGBLOB | Da
+Tip artikla | TEXT | Da
+Oznaka artikla | TEXT | Da
 
 ## Pravila: Detaljni pregled odjevnog artikla
 Kupcu se mora prikazati određeni odabrani odjevni artikli koji se trenutno nalaze u bazi obzirom na njegov odabir iz prethodnog prikaza svih artikala. Detaljnom prikazu informacija (ID, naziv, jedinična količina, dostupne količine za veličine (S, M, L) te slika) može se pristupiti samo kao što je navedeno.
@@ -129,6 +155,31 @@ Jednom uspješno dodani artikli nalaze se u aktivnoj košarici. Košaricu je mog
 ![PI kosarica Class Diagram](https://user-images.githubusercontent.com/80068983/187231432-94e26cc9-5cfb-4aa2-ab51-59964fa76d12.png)
 
 ## Podatkovni skup: Pregled košarice
+Tablica: Korisnik
+Atribut | Tip | Obavezni podatak
+------ | ----- | ------------------ 
+Artikli ID | INT | Da
+Vrsta korisnika ID | INT | Da
+Vrsta korisnika vrsta | TEXT | Da
+Korisnik ID | INT | Da
+Korisničko ime | TEXT | Da
+Korisnička lozinka | FLOAT | Da
+Korisnička ponovljena lozinka | INT | Da
+Korisnički e-mail | INT | Da
+
+Tablica: Artikli
+Atribut | Tip | Obavezni podatak
+------ | ----- | ------------------ 
+Artikli ID | INT | Da
+Korisnik ID | INT | Da
+Naziv artikla | TEXT | Da
+Cijena artikla | FLOAT | Da
+Veličina S | INT | Da
+Veličina M | INT | Da
+Veličina L | INT | Da
+Slika artikla | LONGBLOB | Da
+Tip artikla | TEXT | Da
+Oznaka artikla | TEXT | Da
 
 ## Pravila: Pregled košarice
 Korisniku se moraju prikazati svi artikli u formi košarice (sličica košarice za kupnju) u obliku tablice (dataGridView) koje je prethodno uspješno dodao u istu. Nastavak na kupnju moguć je ukoliko košarica nije prazna i ukoliko je korisnik prijavljen, tj. ne pristupa trgovini kao gost.
@@ -156,6 +207,31 @@ Jedini dijaloški okvir u cijeloj aplikaciji. Moguće mu je pristupiti samo kao 
 ![PI kupnja Class Diagram](https://user-images.githubusercontent.com/80068983/187250583-68fefed8-2ad8-4b61-86e3-5e4e7cbf2f99.png)
 
 ## Podatkovni skup: Kupnja odjevnih artikala
+Tablica: Korisnik
+Atribut | Tip | Obavezni podatak
+------ | ----- | ------------------ 
+Artikli ID | INT | Da
+Vrsta korisnika ID | INT | Da
+Vrsta korisnika vrsta | TEXT | Da
+Korisnik ID | INT | Da
+Korisničko ime | TEXT | Da
+Korisnička lozinka | FLOAT | Da
+Korisnička ponovljena lozinka | INT | Da
+Korisnički e-mail | INT | Da
+
+Tablica: Artikli
+Atribut | Tip | Obavezni podatak
+------ | ----- | ------------------ 
+Artikli ID | INT | Da
+Korisnik ID | INT | Da
+Naziv artikla | TEXT | Da
+Cijena artikla | FLOAT | Da
+Veličina S | INT | Da
+Veličina M | INT | Da
+Veličina L | INT | Da
+Slika artikla | LONGBLOB | Da
+Tip artikla | TEXT | Da
+Oznaka artikla | TEXT | Da
 
 ## Pravila: Kupnja odjevnih artikala
 Korisniku se mora prikazati dijaloški okvir za unos kartičnih podataka koji onemogućuje klik na vanjske okvire sve dok njegovi uvjeti nisu ispunjeni ili se ne odabere u potpunosti zatvoriti. 
