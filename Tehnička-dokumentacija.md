@@ -73,10 +73,13 @@ Pregledu odjevnih artikala mogu pristupiti i neregistrirani korisnici (Guest) i 
 ## Podatkovni skup: Pregled odjevnih artikala
 
 ## Pravila: Pregled odjevnih artikala
+Kupcu se moraju prikazati svi odjevni artikli koji se trenutno nalaze u bazi obzirom na njegov odabir iz padajućeg izbornika (Majice, Hlače, Haljine, Obuća) te po potrebi filtrirani, sortirani, pretraženi samo određeni artikli.
 
 ## Preduvjeti: Pregled odjevnih artikala
+Korisnik mora biti prijavljen (što znači da prethodno mora biti registriran) ili aplikaciji pristupiti kao gost (Guest user). Nakon ulaska na početni zaslon, pozicionira se na izbornu traku u gornjem dijelu aplikacije (tzv. banner).
 
 ## Finalna stanja: Pregled odjevnih artikala
+Klikom na ikonu odjeće (sličica haljine) u banneru, klikom na određeni tip artikla (Majice, Hlače, Haljine, Obuća) prikazuju se svi dostupni artikli u dinamičkom prikazu u stilu slika + naziv + cijena proizvoda.
 
 ## Prozori: Pregled odjevnih artikala
 
@@ -97,10 +100,13 @@ Na istome prozoru omogućeno mu je čitati i ostavljati komentare za odabrani ar
 ## Podatkovni skup: Detaljni pregled odjevnog artikla
 
 ## Pravila: Detaljni pregled odjevnog artikla
+Kupcu se mora prikazati određeni odabrani odjevni artikli koji se trenutno nalaze u bazi obzirom na njegov odabir iz prethodnog prikaza svih artikala. Detaljnom prikazu informacija (ID, naziv, jedinična količina, dostupne količine za veličine (S, M, L) te slika) može se pristupiti samo kao što je navedeno.
 
 ## Preduvjeti: Detaljni pregled odjevnog artikla
+Korisnik mora biti prijavljen (što znači da prethodno mora biti registriran) ili aplikaciji pristupiti kao gost (Guest user). Nakon ulaska na početni zaslon, pozicionira se na izbornu traku u gornjem dijelu aplikacije (tzv. banner). Nakon toga mora kliknuti na jedan željeni odjevni artikl.
 
 ## Finalna stanja: Detaljni pregled odjevnog artikla
+Klikom na jedan željeni odjevni artikl u prikazu svih artikala, prikazuju se sve detaljne informacije o artiklu. Dostavljanje u košaricu moguće dopustivo je ukoliko korisnik odabere veličinu i (dopustivu) količinu za željeni artikl.
 
 ## Prozori: Detaljni pregled odjevnog artikla
 
