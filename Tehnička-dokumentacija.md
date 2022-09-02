@@ -314,9 +314,8 @@ Sekvencijalni dijagram radnji pri interakciji sa serverom:
 
 ![PI karticno placanje Sequence Diagram](https://user-images.githubusercontent.com/80068983/186919416-a6e37f76-0f31-48de-9734-d8b98cf8b768.png)
 
-## 2.10. Video prezentacija
-
-https://user-images.githubusercontent.com/80068983/188027807-b35ed2d0-b2bf-4212-bfe5-bb39192c7b3c.mp4
+## 2.10. Video prezentacija - Vid Tomljenović
+https://user-images.githubusercontent.com/80068983/188118316-5ef5e97d-c479-411b-9732-d04dec4b8fd0.mp4
 
 
 # 3. Produkcijska i razvojna okolina
