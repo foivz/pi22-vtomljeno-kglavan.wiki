@@ -315,7 +315,9 @@ Sekvencijalni dijagram radnji pri interakciji sa serverom:
 ![PI karticno placanje Sequence Diagram](https://user-images.githubusercontent.com/80068983/186919416-a6e37f76-0f31-48de-9734-d8b98cf8b768.png)
 
 ## 2.10. Video prezentacija - Vid Tomljenović
-https://user-images.githubusercontent.com/80068983/188124685-03034f80-0ee5-425a-ae46-7735fd8b2677.mp4
+Video prezentacija funkcionalnosti 01, 02, 03 i još mnogo toga:
+
+[Chic Boutique](https://user-images.githubusercontent.com/80068983/188124685-03034f80-0ee5-425a-ae46-7735fd8b2677.mp4)
 
 # 3. Produkcijska i razvojna okolina
 ## 3.1 Upute
