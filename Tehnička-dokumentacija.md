@@ -317,7 +317,7 @@ Sekvencijalni dijagram radnji pri interakciji sa serverom:
 ## 2.10. Video prezentacija - Vid Tomljenović
 Video prezentacija funkcionalnosti 01, 02, 03 i još mnogo toga:
 
-[Chic Boutique](https://user-images.githubusercontent.com/80068983/188124685-03034f80-0ee5-425a-ae46-7735fd8b2677.mp4)
+[Chic Boutique](https://user-images.githubusercontent.com/80068983/188869769-e873436d-d1df-4f5f-9208-16255bca4476.mp4)
 
 # 3. Produkcijska i razvojna okolina
 ## 3.1 Upute
