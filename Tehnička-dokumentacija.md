@@ -330,7 +330,7 @@ Nakon što je korisnik preuzeo program, potrebno je preko NuGet package managera
 
 [PDFsharp](https://www.nuget.org/packages/PDFsharp/)
 
-Tada je aplikaciju moguće pokrenuti u DeBug modu, u slučaju želje za pokretanjem .exe datoteke ista se kao Release mode pokreće --> NAVESTI PUTANJU <--
+Tada je aplikaciju moguće pokrenuti u DeBug modu, u slučaju želje za pokretanjem .exe datoteke ista se kao Release mode pokreće: C:\Users\tomlj (publish, setup, PI - INVENTura - kglavan vtomljeno
 ## 3.2 Testiranje
 
 Testni podaci za prijavu različitih korisnika:
